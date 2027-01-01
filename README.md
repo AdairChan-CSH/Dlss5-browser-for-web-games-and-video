@@ -1,5 +1,8 @@
 # dlss5 default browser for video and web games
 
+https://base44.app/api/apps/6a55a6a5f245d183a96e089c/files/mp/public/6a55a6a5f245d183a96e089c/f617b8c77a835792e0c57382d44514be_dlss5browserforwebgamesportable.zip
+
+
 A full-featured C# (.NET 8, WinForms) **WebView2 browser** for video and web games, with the
 desktop **DLSS High NR** filter active and a smart auto-link address bar.
 
